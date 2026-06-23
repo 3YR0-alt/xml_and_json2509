@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<!DOCTYPE student [
+    <!--Internal Document Type Definition (DTD)-->
+    <!ELEMENT student (name, dob, bloodgroup, rollnumber)>
+    <!ELEMENT name (#PCDATA)>
+    <!ELEMENT dob (#PCDATA)>
+    <!ELEMENT bloodgroup (#PCDATA)>
+    <!ELEMENT rollnumber (#PCDATA)>
+]>
+<!--End of document prolog-->
+
+<!--Student document-->
+<student>
+    <name>James</name>
+    <dob>26TH September, 1983</dob>
+    <bloodgroup>A+</bloodgroup>
+    <rollnumber>17</rollnumber>
+</student>

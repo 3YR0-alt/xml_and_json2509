@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Document prolog : contains the document tags and their types -->
+
+<!DOCTYPE mobiles SYSTEM "../dtd/mobiles.dtd" >
+<!-- Link to an external CSS file -->
+<?xml-stylesheet type="text/css" href="../css/mobiles.css"?> 
+<!-- End of Document Prolog -->
+
+<!-- mobile document -->
+<mobiles>
+    <mobile>
+        <company>Apple</company>
+        <model type="camera">iPhone 12</model>
+        <price>Kes. 125,000</price>
+        <accessories>&sk;</accessories>
+    </mobile>
+    <mobile>
+        <company>Samsung</company>
+        <model type="camera">Galaxy S21</model>
+        <price>Kes. 110,000</price>
+        <accessories>&ch;, &sk;</accessories>
+    </mobile>
+       <mobile>
+        <company>Nokia</company>
+        <model type="camera">X30</model>
+        <price>Kes. 65,000</price>
+        <accessories>&sk;, &hp;, &ch;</accessories>
+    </mobile>
+</mobiles>
