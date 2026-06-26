@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--TODO: link to the employee's xsl file-->
+<?xml-stylesheet type="text/xsl" href="../xsl/employees.xsl"?>
+
+<!--Link to the employee's xsd file-->
+<employee xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		   xsi:noNamespaceSchemaLocation="employees_xsd.xsd">
+	<!--Employee's Details-->
+	<employee>
+		<name>Roberts Robertson</name>
+		<age>30</age>
+		<department>Engineering</department>
+		<language>English</language>
+		<salary>75000.00</salary> 
+		<!--Min. salary supposed to be 1250.00-->
+		</employee>
+	<employee>
+		<name>Jane Juliet</name>
+		<age>28</age>
+		<department>Marketing</department>
+		<language>Spanish</language>
+		<salary>65000.00</salary>
+	</employee>
+	<employee>
+		<name>Bob Smith</name>
+		<age>35</age>
+		<department>Sales</department>
+		<language>French</language>
+		<salary>70000.00</salary>
+	</employee>
+	<employee>
+		<name>Alice N.Wonderland</name>
+		<age>32</age>
+		<department>HR</department>
+		<language>German</language>
+		<salary>72000.00</salary>
+	</employee>
+	<employee>
+		<name>Charlie Kirk</name>
+		<age>29</age>
+		<department>Finance</department>
+		<language>Japanese</language>
+		<salary>78000.00</salary>
+	</employee>
+	<employee>
+		<name>Arron Davis</name>
+		<age>31</age>
+		<department>IT</department>
+		<language>English</language>
+		<salary>80000.00</salary>
+	</employee>
+</employee>

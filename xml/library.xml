@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<library xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		 xsi:noNamespaceSchemaLocation="../xsd/library.xsd">
+	<book isbn="978-0-123456-78-9">
+		<title>Learning XML</title>
+		<publisher>
+			<name>Academic Press</name>
+			<city>San Francisco</city>
+		</publisher>
+		<author id="a001">
+			<firstname>Donald E.</firstname>
+			<lastname>Knuth</lastname>
+		</author>
+		<author id="a002">
+			<firstname>John</firstname>
+			<lastname>Doe</lastname>
+		</author>
+		<description>
+			This book is a beginner-friendly guide to XML.
+			<note>Update for XML 1.2</note>
+			<note>Includes xml schema exercises</note>
+		</description>
+	</book>
+	<book isbn="978-0-123456-78-9">
+		<title>Advanced SD Concepts</title>
+		<publisher>
+			<name>ShemaWorks</name>
+			<city>Mombasa</city>
+		</publisher>
+		<author id="a003">
+			<firstname>Anne</firstname>
+			<lastname>Muisa</lastname>
+		</author>
+	</book>
+</library>

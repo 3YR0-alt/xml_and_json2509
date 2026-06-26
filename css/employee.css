@@ -1,0 +1,32 @@
+@charset "utf-8";
+/*CSS file that will be used to style the employees output file. */
+
+body {background-color: lightskyblue;}
+
+/*Style the page headings using a class selector*/
+.page-heading {
+    color: #f00;
+    font-weight: 800;
+    font-size: 2.2em;
+    text-align: center;
+    font-family: 'Century Gothic';
+}
+.data-table {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    color: inherit;
+}
+/* Style the table's odd and even rows differently */
+.data-table tr:nth-child(odd) {
+
+    .data-table tr:nth-child(even) {
+        /* Style the heading row differently */
+        .data-table tr:first-child background-color: rgba(210,123, 243, 1);
+        text-align: center;
+        font-weight: 800;
+        font-size: 1.2em;
+        background-color: #4075a8;
+        background-color: #0d55ff;
+    }
+}
